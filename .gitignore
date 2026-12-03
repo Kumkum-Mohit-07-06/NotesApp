@@ -1,0 +1,23 @@
+# Environment files (matches database.env and any .env*)
+*.env
+.env*
+!.env.example
+
+# Dependencies
+NotesApp/node_modules/
+server/node_modules/
+
+# Build output
+NotesApp/dist/
+NotesApp/build/
+
+# Uploaded files (if user uploads shouldn't be committed)
+server/upload/
+
+# Logs & OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
